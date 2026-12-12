@@ -1,0 +1,9 @@
+include README.md
+include LICENSE
+include CITATION.cff
+recursive-include data *.csv
+recursive-include gallery *.svg
+recursive-include examples *.R
+recursive-include tests *.py
+recursive-include scripts *.py
+recursive-include .github *.yml

@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="610" viewBox="0 0 940 610" role="img" aria-label="Propensity score distribution — mirror histogram">
+  <style>
+    .title { font-family: Helvetica, Arial, sans-serif; font-size: 17px; font-weight: 700; fill: #222222; }
+    .subtitle { font-family: Helvetica, Arial, sans-serif; font-size: 12px; fill: #666666; }
+    .axis { stroke: #666666; stroke-width: 1; }
+    .grid { stroke: #DDDDDD; stroke-width: 1; }
+    .tick { font-family: Helvetica, Arial, sans-serif; font-size: 11px; fill: #444444; }
+    .label { font-family: Helvetica, Arial, sans-serif; font-size: 12px; fill: #222222; }
+    .legend { font-family: Helvetica, Arial, sans-serif; font-size: 12px; fill: #222222; }
+    .note { font-family: Helvetica, Arial, sans-serif; font-size: 11px; fill: #666666; }
+  </style>
+  <rect x="0" y="0" width="940" height="610" fill="#FFFFFF"/>
+  <text class="title" x="470" y="30" text-anchor="middle">Propensity score distribution — mirror histogram</text>
+  <text class="subtitle" x="470" y="50" text-anchor="middle">Synthetic cohort (n=300); before versus after 1:1 matching (93 pairs)</text>
+  <rect x="78" y="118" width="340" height="350" fill="#FCFCFC" stroke="#DDDDDD"/>
+  <line class="axis" x1="78" y1="293.0" x2="418" y2="293.0"/>
+  <rect x="95.5" y="293.0" width="16.0" height="18.1" fill="#D55E00" fill-opacity="0.78"/>
+  <rect x="112.5" y="280.9" width="16.0" height="12.1" fill="#0072B2" fill-opacity="0.78"/>
+  <rect x="112.5" y="293.0" width="16.0" height="126.8" fill="#D55E00" fill-opacity="0.78"/>
+  <rect x="129.5" y="244.7" width="16.0" height="48.3" fill="#0072B2" fill-opacity="0.78"/>
+  <rect x="129.5" y="293.0" width="16.0" height="120.7" fill="#D55E00" fill-opacity="0.78"/>
+  <rect x="146.5" y="268.9" width="16.0" height="24.1" fill="#0072B2" fill-opacity="0.78"/>
+  <rect x="146.5" y="293.0" width="16.0" height="144.9" fill="#D55E00" fill-opacity="0.78"/>
+  <rect x="163.5" y="202.4" width="16.0" height="90.6" fill="#0072B2" fill-opacity="0.78"/>
+  <rect x="163.5" y="293.0" width="16.0" height="96.6" fill="#D55E00" fill-opacity="0.78"/>
+  <rect x="180.5" y="238.7" width="16.0" height="54.3" fill="#0072B2" fill-opacity="0.78"/>
+  <rect x="180.5" y="293.0" width="16.0" height="163.0" fill="#D55E00" fill-opacity="0.78"/>
+  <rect x="197.5" y="244.7" width="16.0" height="48.3" fill="#0072B2" fill-opacity="0.78"/>
+  <rect x="197.5" y="293.0" width="16.0" height="114.7" fill="#D55E00" fill-opacity="0.78"/>
+  <rect x="214.5" y="226.6" width="16.0" height="66.4" fill="#0072B2" fill-opacity="0.78"/>
+  <rect x="214.5" y="293.0" width="16.0" height="114.7" fill="#D55E00" fill-opacity="0.78"/>
+  <rect x="231.5" y="256.8" width="16.0" height="36.2" fill="#0072B2" fill-opacity="0.78"/>
+  <rect x="231.5" y="293.0" width="16.0" height="30.2" fill="#D55E00" fill-opacity="0.78"/>
+  <rect x="248.5" y="238.7" width="16.0" height="54.3" fill="#0072B2" fill-opacity="0.78"/>
+  <rect x="248.5" y="293.0" width="16.0" height="66.4" fill="#D55E00" fill-opacity="0.78"/>
+  <rect x="265.5" y="256.8" width="16.0" height="36.2" fill="#0072B2" fill-opacity="0.78"/>
+  <rect x="265.5" y="293.0" width="16.0" height="36.2" fill="#D55E00" fill-opacity="0.78"/>
+  <rect x="282.5" y="220.6" width="16.0" height="72.4" fill="#0072B2" fill-opacity="0.78"/>
+  <rect x="282.5" y="293.0" width="16.0" height="42.3" fill="#D55E00" fill-opacity="0.78"/>
+  <rect x="299.5" y="226.6" width="16.0" height="66.4" fill="#0072B2" fill-opacity="0.78"/>
+  <rect x="299.5" y="293.0" width="16.0" height="18.1" fill="#D55E00" fill-opacity="0.78"/>
+  <rect x="316.5" y="268.9" width="16.0" height="24.1" fill="#0072B2" fill-opacity="0.78"/>
+  <rect x="316.5" y="293.0" width="16.0" height="6.0" fill="#D55E00" fill-opacity="0.78"/>
+  <rect x="333.5" y="262.8" width="16.0" height="30.2" fill="#0072B2" fill-opacity="0.78"/>
+  <rect x="333.5" y="293.0" width="16.0" height="6.0" fill="#D55E00" fill-opacity="0.78"/>
+  <rect x="350.5" y="274.9" width="16.0" height="18.1" fill="#0072B2" fill-opacity="0.78"/>
+  <rect x="350.5" y="293.0" width="16.0" height="6.0" fill="#D55E00" fill-opacity="0.78"/>
+  <rect x="367.5" y="274.9" width="16.0" height="18.1" fill="#0072B2" fill-opacity="0.78"/>
+  <line class="axis" x1="78.0" y1="468" x2="78.0" y2="473"/>
+  <text class="tick" x="78.0" y="487" text-anchor="middle">0.00</text>
+  <line class="axis" x1="163.0" y1="468" x2="163.0" y2="473"/>
+  <text class="tick" x="163.0" y="487" text-anchor="middle">0.25</text>
+  <line class="axis" x1="248.0" y1="468" x2="248.0" y2="473"/>
+  <text class="tick" x="248.0" y="487" text-anchor="middle">0.50</text>
+  <line class="axis" x1="333.0" y1="468" x2="333.0" y2="473"/>
+  <text class="tick" x="333.0" y="487" text-anchor="middle">0.75</text>
+  <line class="axis" x1="418.0" y1="468" x2="418.0" y2="473"/>
+  <text class="tick" x="418.0" y="487" text-anchor="middle">1.00</text>
+  <line class="axis" x1="73" y1="130.0" x2="78" y2="130.0"/>
+  <text class="tick" x="69" y="134.0" text-anchor="end">27</text>
+  <line class="axis" x1="73" y1="293.0" x2="78" y2="293.0"/>
+  <text class="tick" x="69" y="297.0" text-anchor="end">0</text>
+  <line class="axis" x1="73" y1="456.0" x2="78" y2="456.0"/>
+  <text class="tick" x="69" y="460.0" text-anchor="end">-27</text>
+  <text class="label" x="248" y="104" text-anchor="middle">Before matching (n=300)</text>
+  <rect x="522" y="118" width="340" height="350" fill="#FCFCFC" stroke="#DDDDDD"/>
+  <line class="axis" x1="522" y1="293.0" x2="862" y2="293.0"/>
+  <rect x="556.5" y="280.9" width="16.0" height="12.1" fill="#0072B2" fill-opacity="0.78"/>
+  <rect x="556.5" y="293.0" width="16.0" height="12.1" fill="#D55E00" fill-opacity="0.78"/>
+  <rect x="573.5" y="244.7" width="16.0" height="48.3" fill="#0072B2" fill-opacity="0.78"/>
+  <rect x="573.5" y="293.0" width="16.0" height="48.3" fill="#D55E00" fill-opacity="0.78"/>
+  <rect x="590.5" y="268.9" width="16.0" height="24.1" fill="#0072B2" fill-opacity="0.78"/>
+  <rect x="590.5" y="293.0" width="16.0" height="36.2" fill="#D55E00" fill-opacity="0.78"/>
+  <rect x="607.5" y="202.4" width="16.0" height="90.6" fill="#0072B2" fill-opacity="0.78"/>
+  <rect x="607.5" y="293.0" width="16.0" height="84.5" fill="#D55E00" fill-opacity="0.78"/>
+  <rect x="624.5" y="238.7" width="16.0" height="54.3" fill="#0072B2" fill-opacity="0.78"/>
+  <rect x="624.5" y="293.0" width="16.0" height="48.3" fill="#D55E00" fill-opacity="0.78"/>
+  <rect x="641.5" y="244.7" width="16.0" height="48.3" fill="#0072B2" fill-opacity="0.78"/>
+  <rect x="641.5" y="293.0" width="16.0" height="48.3" fill="#D55E00" fill-opacity="0.78"/>
+  <rect x="658.5" y="226.6" width="16.0" height="66.4" fill="#0072B2" fill-opacity="0.78"/>
+  <rect x="658.5" y="293.0" width="16.0" height="72.4" fill="#D55E00" fill-opacity="0.78"/>
+  <rect x="675.5" y="256.8" width="16.0" height="36.2" fill="#0072B2" fill-opacity="0.78"/>
+  <rect x="675.5" y="293.0" width="16.0" height="30.2" fill="#D55E00" fill-opacity="0.78"/>
+  <rect x="692.5" y="238.7" width="16.0" height="54.3" fill="#0072B2" fill-opacity="0.78"/>
+  <rect x="692.5" y="293.0" width="16.0" height="66.4" fill="#D55E00" fill-opacity="0.78"/>
+  <rect x="709.5" y="256.8" width="16.0" height="36.2" fill="#0072B2" fill-opacity="0.78"/>
+  <rect x="709.5" y="293.0" width="16.0" height="36.2" fill="#D55E00" fill-opacity="0.78"/>
+  <rect x="726.5" y="274.9" width="16.0" height="18.1" fill="#0072B2" fill-opacity="0.78"/>
+  <rect x="726.5" y="293.0" width="16.0" height="42.3" fill="#D55E00" fill-opacity="0.78"/>
+  <rect x="743.5" y="244.7" width="16.0" height="48.3" fill="#0072B2" fill-opacity="0.78"/>
+  <rect x="743.5" y="293.0" width="16.0" height="18.1" fill="#D55E00" fill-opacity="0.78"/>
+  <rect x="760.5" y="280.9" width="16.0" height="12.1" fill="#0072B2" fill-opacity="0.78"/>
+  <rect x="760.5" y="293.0" width="16.0" height="6.0" fill="#D55E00" fill-opacity="0.78"/>
+  <rect x="777.5" y="287.0" width="16.0" height="6.0" fill="#0072B2" fill-opacity="0.78"/>
+  <rect x="777.5" y="293.0" width="16.0" height="6.0" fill="#D55E00" fill-opacity="0.78"/>
+  <rect x="794.5" y="287.0" width="16.0" height="6.0" fill="#0072B2" fill-opacity="0.78"/>
+  <rect x="794.5" y="293.0" width="16.0" height="6.0" fill="#D55E00" fill-opacity="0.78"/>
+  <line class="axis" x1="522.0" y1="468" x2="522.0" y2="473"/>
+  <text class="tick" x="522.0" y="487" text-anchor="middle">0.00</text>
+  <line class="axis" x1="607.0" y1="468" x2="607.0" y2="473"/>
+  <text class="tick" x="607.0" y="487" text-anchor="middle">0.25</text>
+  <line class="axis" x1="692.0" y1="468" x2="692.0" y2="473"/>
+  <text class="tick" x="692.0" y="487" text-anchor="middle">0.50</text>
+  <line class="axis" x1="777.0" y1="468" x2="777.0" y2="473"/>
+  <text class="tick" x="777.0" y="487" text-anchor="middle">0.75</text>
+  <line class="axis" x1="862.0" y1="468" x2="862.0" y2="473"/>
+  <text class="tick" x="862.0" y="487" text-anchor="middle">1.00</text>
+  <line class="axis" x1="517" y1="130.0" x2="522" y2="130.0"/>
+  <text class="tick" x="513" y="134.0" text-anchor="end">27</text>
+  <line class="axis" x1="517" y1="293.0" x2="522" y2="293.0"/>
+  <text class="tick" x="513" y="297.0" text-anchor="end">0</text>
+  <line class="axis" x1="517" y1="456.0" x2="522" y2="456.0"/>
+  <text class="tick" x="513" y="460.0" text-anchor="end">-27</text>
+  <text class="label" x="692" y="104" text-anchor="middle">After matching (n=186)</text>
+  <text class="tick" x="470" y="512" text-anchor="middle">Estimated propensity score</text>
+  <text class="tick" x="24" y="293" text-anchor="middle" transform="rotate(-90 24 293)">Count</text>
+  <rect x="320.0" y="573" width="12" height="12" fill="#0072B2" fill-opacity="0.78"/>
+  <text class="legend" x="338.0" y="584">Treated (up)</text>
+  <rect x="478.0" y="573" width="12" height="12" fill="#D55E00" fill-opacity="0.78"/>
+  <text class="legend" x="496.0" y="584">Control (down)</text>
+</svg>

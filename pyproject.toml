@@ -1,0 +1,57 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "propensity-score-matching-cli"
+version = "1.0.0"
+description = "Zero-dependency Python library & CLI for clinical propensity score matching (1:1/1:k caliper PSM), IPTW (ATE/ATT/stabilized/overlap), covariate balance SMD & built-in SVG Love Plot + PS mirror histogram with R glm cross-check"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Jikeyan Open Science Contributors" }]
+keywords = [
+  "propensity score matching",
+  "IPTW",
+  "overlap weighting",
+  "causal inference",
+  "observational study",
+  "biostatistics",
+  "STROBE",
+  "love plot",
+]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Science/Research",
+  "Intended Audience :: Healthcare Industry",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Medical Science Apps.",
+  "Topic :: Scientific/Engineering :: Mathematics",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["build>=1.0", "wheel"]
+
+[project.urls]
+Homepage = "https://github.com/871922384/propensity-score-matching-cli"
+Documentation = "https://github.com/871922384/propensity-score-matching-cli#readme"
+Repository = "https://github.com/871922384/propensity-score-matching-cli"
+Issues = "https://github.com/871922384/propensity-score-matching-cli/issues"
+
+[project.scripts]
+psm-calc = "psm_calc.cli:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+psm_calc = ["py.typed"]

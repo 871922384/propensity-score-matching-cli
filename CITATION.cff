@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "propensity-score-matching-cli: zero-dependency clinical propensity-score matching, IPTW, balance diagnostics and SVG Love plots"
+type: software
+version: 1.0.0
+date-released: "2026-12-12"
+license: MIT
+repository-code: "https://github.com/871922384/propensity-score-matching-cli"
+url: "https://github.com/871922384/propensity-score-matching-cli"
+abstract: >-
+  A Python standard-library-only library and CLI for propensity-score methods in
+  observational clinical research: exact logistic propensity models by IRLS,
+  1:1 and 1:k caliper nearest-neighbour matching on logit(PS), inverse
+  probability of treatment weighting for ATE, ATT, stabilized and overlap
+  estimands, Kish effective sample sizes, standardized mean differences and
+  variance ratios, binary and continuous treatment-effect estimates, and
+  byte-deterministic SVG Love plots and propensity-score mirror histograms.
+  Cross-checked against R glm. Intended for research methodology, teaching and
+  reporting support; not medical diagnosis.
+authors:
+  - name: "Jikeyan Open Science Contributors"
+keywords:
+  - propensity score matching
+  - IPTW
+  - overlap weighting
+  - causal inference
+  - observational study
+  - covariate balance
+  - standardized mean difference
+  - STROBE
+  - biostatistics
+  - open science
